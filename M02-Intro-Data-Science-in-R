@@ -1,0 +1,99 @@
+---
+title: "M02-Intro-Data-Science-in-R"
+author: "Daisy Hernandez"
+date: "2026-12-08"
+format: 
+  html:  
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: flatly
+    code-tools: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# The Reproducibility Crisis
+
+> Summarize the video presentation about the reproducibility crisis (Step 1).
+
+The video explained that many published findings cannot be confirmed when other people try to repeat the work, which is why reproducibility has become such a big concern in research. Reproducibility is when someone takes the exact same data, code, and steps and arrives at the same results. Replicability is a bigger test, where a separate study collects brand new data to answer the same question and still lands on consistent findings.
+
+The takeaway for me was that good documentation is not optional. The video walked through the Reproducible Project Pyramid, which starts with Data at the bottom and builds up through Version Control, Scripts and Literate Coding, Analysis and Visualization, and finally Reporting at the top. It also introduced the TIER protocol as a way to organize project folders from day one, and it encouraged automating every step with scripts so nothing depends on memory or manual clicking.
+
+::: callout-note
+The person who benefits most from a well documented project is usually the one who created it, especially when they come back to it months later.
+:::
+
+# New Things I Learned About Reproducible Data Science and Literate Coding
+
+> Summarize the new things you learned in this module about reproducible data science and literate coding.
+
+Before this module, I mostly thought of organization as naming files clearly. Now I understand that a reproducible project needs a deliberate structure, with raw data kept untouched in its own folder and separate spaces for scripts, documentation, and outputs. I also learned that automation is what makes a project truly repeatable, because a script can rebuild every step from the original data without me having to remember what I did.
+
+Literate coding was also new to me. It mixes written explanation, code, and visuals in a single document so the reader can follow the reasoning behind every step. Coming from a Communication Studies background, I appreciated this idea a lot because it treats analysis as a story that needs to be told clearly, not just a block of code that runs.
+
+# Quarto Lectures I Found Impressive
+
+> Summarize the instructor's lectures about Quarto that you found impressive. Do you see yourself using Quarto every day for your job or studies?
+
+The lectures showed that Quarto can turn one source file into many different outputs, such as HTML pages, PDFs, Word documents, slide decks, websites, and even books. I was impressed that the same document can hold my writing, my R code, and the results of that code, and that everything updates when I render it again.
+
+The interactive features stood out the most. Observable JavaScript lets readers adjust inputs like sliders and see charts change in real time, which feels much more engaging than a static report. I can see myself using Quarto often, both for class assignments and for my freelance social media work, where I could build monthly performance reports for clients that combine engagement data, charts, and written insights in one polished file.
+
+# The Tidyverse Ecosystem and What You Can Do With R
+
+> Summarize what you learned in this module about the Tidyverse ecosystem in R. What can you do with R?
+
+The Tidyverse is a family of R packages designed to share the same grammar and work smoothly together. After installing it once with `install.packages("tidyverse")`, you load it in each session with `library(tidyverse)`. I learned that `readr` brings data into R, `tidyr` reshapes it, `dplyr` transforms it, and `ggplot2` visualizes it. The main `dplyr` verbs I practiced were `filter` to keep certain rows, `select` to choose columns, `mutate` to create new variables, `arrange` to sort, and `summarise` to collapse data into summary values, often paired with `group_by`.
+
+R can handle an entire data project from start to finish: importing files, cleaning messy records, reshaping tables, running statistical analysis, building visualizations, and publishing reports. Using an IDE like RStudio or Positron keeps all of this in one workspace, where I can see my code, console, environment, files, and plots at the same time.
+
+::: callout-tip
+## Tidy Data Rules
+
+1.  Each **variable** gets its own column.
+2.  Each **observation** gets its own row.
+3.  Each **value** gets its own cell.
+:::
+
+# Reproducibility in My Field and How Quarto Helps
+
+> What do you think about the reproducible crisis in your field? How can Quarto help address the concerns you have about reproducibility in your line of work?
+
+In social media management and digital marketing, I think reproducibility is a real but often overlooked problem. Many reports are built by exporting numbers from different platforms, pasting them into spreadsheets, and editing them by hand, which makes it hard to explain later exactly how a metric like engagement rate was calculated. When a client asks why results changed from one month to the next, I need to be able to show my process and trust that the numbers were calculated the same way each time.
+
+Quarto helps by keeping the data, the code that calculates each metric, and my written explanation together in one document. If I need to rerun a report with a new month of data, I can render the same file and know the calculations are consistent. It also makes my work easier to hand off to a teammate or client, since anyone can open the file and see what was done and why.
+
+# Two Packages That Could Enhance My Career
+
+> Among the various packages introduced, choose two packages beyond the Tidyverse ecosystem, base R, and Quarto that could enhance your job/career. Tell me why you think so.
+
+::: panel-tabset
+## Plotly
+
+Plotly turns standard charts into interactive graphics that users can hover over, zoom into, and filter. In my freelance work, clients are not always data people, so letting them explore their own follower growth or post performance by hovering over a chart makes the results easier to understand. Interactive visuals also make my reports look more professional and help me stand out from social media managers who only send screenshots of platform dashboards.
+
+## Janitor
+
+Janitor is built to clean up messy data quickly, with functions like `clean_names()` that standardize column names and `tabyl()` that creates clean frequency tables. Exports from Instagram, TikTok, and other platforms often come with inconsistent column names, extra spaces, and blank rows. Janitor would save me a lot of time preparing that data before analysis and would reduce mistakes that come from cleaning by hand.
+:::
+
+# My Take on the R vs. Python Debate
+
+> Refer to the debate on R vs. Python. What is your take on this debate? Consider how Quarto enables people using R and Python in the same team to still collaborate.
+
+Python is a general purpose language, so it shows up in web development, automation, and machine learning, and it has strong libraries for deep learning. R was built for statistics, which makes it very natural for data cleaning, exploratory analysis, and visualization, especially with the Tidyverse and `ggplot2`. Each language has a strong community and plenty of resources, so neither one is a bad choice.
+
+My view is that the debate matters less than the problem you are trying to solve. For marketing analytics and reporting, R fits my needs well, but I can see Python being the better pick for a team building automated pipelines or AI tools. Quarto makes the choice less stressful because it supports both languages, so a team can combine R and Python code in the same project and still produce one shared report.
+
+# Appendix
+
+> Links to the published work for this assignment.
+
+**GitHub Repository:** <https://github.com/daisyxhernandez20-oss/M02-Intro-Data-Science-in-R>
+
+**GitHub Pages (Published Report):** <https://daisyxhernandez20-oss.github.io/M02-Intro-Data-Science-in-R/>
